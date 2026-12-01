@@ -1,12 +1,12 @@
 ---
-title: Atmospheric Horizon gets a Pumpkin server integration
+title: Atmospheric Pumpkin gets a Pumpkin server integration
 description: A loopback bridge, fail-closed writes and per-player ATProto sessions connect the Fabric client to a Pumpkin server.
 date: 2026-11-29
-tags: [atmospheric-horizon, minecraft, pumpkin, atproto]
+tags: [atmospheric-pumpkin, minecraft, pumpkin, atproto]
 draft: false
 ---
 
-Atmospheric Horizon now talks to a Pumpkin server, and the wiring is written to fail closed.
+Atmospheric Pumpkin now talks to a Pumpkin server, and the wiring is written to fail closed.
 
 - A loopback HTTP bridge serves the worker protocol, with request correlation ids and per-player companion commands.
 - Server-side writes are gated, off by default until an operator identity and a sweep period are configured.
