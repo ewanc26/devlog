@@ -1,0 +1,17 @@
+---
+title: Atmospheric Horizon becomes Pumpkin-only
+description: The repository drops its mixin tree, moves to the Pumpkin v0.2 plugin API and renames itself atmospheric-pumpkin, with the Horizon path marked legacy.
+date: 2026-12-01
+tags: [atmospheric-horizon, minecraft, pumpkin]
+draft: false
+---
+
+The repository is now a Pumpkin project. The mixin tree that the original Horizon mod was built on is gone.
+
+- The Pumpkin plugin moves to the v0.2 plugin API, and the plugin lockfile is refreshed.
+- The Horizon mixin tree and root library are removed, and the README install, build and keybind notes now describe Pumpkin.
+- CI releases only from the Pumpkin and worker artifacts.
+- The repository references are renamed to atmospheric-pumpkin, and the Horizon path is marked legacy.
+- The plugin API git pin is recorded as an exception, with the pin rules corrected to match.
+
+Alongside the layout change, a pure-data event core, a coarse deed record and an opt-in firehose counts consumer landed in the relay code.
