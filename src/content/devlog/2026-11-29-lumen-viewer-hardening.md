@@ -1,9 +1,14 @@
 ---
 title: Lumen gets a native viewer and a long hardening pass
 description: Lumen adds a native viewer foundation, paged Videos and HLS fixes, and a long run of input, validation and logging hardening.
-date: 2026-11-29
-tags: [lumen, wii-u, video, hardening]
+date: '2026-11-29'
+tags:
+  - lumen
+  - wii-u
+  - video
+  - hardening
 draft: false
+atUri: at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3n3nd3rxbsp2t
 ---
 
 Lumen's viewer grew a native foundation this week, and then most of the work went into making it survive bad input.

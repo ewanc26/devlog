@@ -1,9 +1,13 @@
 ---
 title: The web tools get one look and share more code
 description: The web apps in pkgs are restyled around a floating pill header, a shared UI gallery and fixtures, and a pile of logic moves into shared packages.
-date: 2026-11-30
-tags: [pkgs, ui, refactor]
+date: '2026-11-30'
+tags:
+  - pkgs
+  - ui
+  - refactor
 draft: false
+atUri: at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3n3nd3rsk462m
 ---
 
 The web tools in pkgs now share one look, and the logic underneath them is starting to live in one place.

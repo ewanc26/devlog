@@ -1,9 +1,14 @@
 ---
 title: Indigo follows Cobalt onto content labels
 description: Indigo takes the same content-label work as Cobalt, with a Content labels menu and preference writes moved into a job.
-date: 2026-11-28
-tags: [indigo, atproto, moderation, labels]
+date: '2026-11-28'
+tags:
+  - indigo
+  - atproto
+  - moderation
+  - labels
 draft: false
+atUri: at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3n3nd3s564f24
 ---
 
 Indigo picks up the content-label work that Cobalt got the day before.

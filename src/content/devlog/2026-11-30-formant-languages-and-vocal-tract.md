@@ -1,9 +1,13 @@
 ---
 title: Formant speaks more languages and models the vocal tract
 description: Formant gets seeded text front ends for Irish, Scottish Gaelic and Welsh, Spanish number reading, and a first area-to-resonance solver.
-date: 2026-11-30
-tags: [formant, speech, languages]
+date: '2026-11-30'
+tags:
+  - formant
+  - speech
+  - languages
 draft: false
+atUri: at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3n3nd3ru6kl2u
 ---
 
 Formant spent the back half of the week on two things at once: more languages, and the physical model underneath the voice.

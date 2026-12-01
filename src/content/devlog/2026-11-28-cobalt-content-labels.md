@@ -1,9 +1,14 @@
 ---
 title: Cobalt decides content labels through Wolfram
 description: Cobalt loads labelers' own definitions, asks the AppView for labels and gets a settings screen for them, with versions 0.18 to 0.22 across two days.
-date: 2026-11-28
-tags: [cobalt, atproto, moderation, labels]
+date: '2026-11-28'
+tags:
+  - cobalt
+  - atproto
+  - moderation
+  - labels
 draft: false
+atUri: at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3n3nd3s6mt62m
 ---
 
 Cobalt now decides content labels through Wolfram's moderation engine instead of ignoring them.

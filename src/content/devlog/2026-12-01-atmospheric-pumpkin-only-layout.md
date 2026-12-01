@@ -1,9 +1,13 @@
 ---
 title: Atmospheric Pumpkin drops the Horizon layout
 description: The repository drops its mixin tree, moves to the Pumpkin v0.2 plugin API and is now named atmospheric-pumpkin, with the Horizon path marked legacy.
-date: 2026-12-01
-tags: [atmospheric-pumpkin, minecraft, pumpkin]
+date: '2026-12-01'
+tags:
+  - atmospheric-pumpkin
+  - minecraft
+  - pumpkin
 draft: false
+atUri: at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3n3nd3rpgfk22
 ---
 
 The repository, now named atmospheric-pumpkin, is a Pumpkin project. The mixin tree that the original Horizon mod was built on is gone.

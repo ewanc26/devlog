@@ -1,9 +1,13 @@
 ---
 title: Paintbrush, a language you paint
 description: Paintbrush programs are two-colour pixel canvases that compile to C11, with a C conformance matrix, a language reference and the first examples.
-date: 2026-12-01
-tags: [paintbrush, c, language]
+date: '2026-12-01'
+tags:
+  - paintbrush
+  - c
+  - language
 draft: false
+atUri: at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3n3nd3rkxb52z
 ---
 
 Paintbrush is a language whose programs are pictures: each token is a two-colour cell pattern on a square canvas. The commits from 1 December add the compiler, the examples and the conformance matrix in one pass.

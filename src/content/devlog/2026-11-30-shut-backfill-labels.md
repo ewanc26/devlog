@@ -1,9 +1,13 @@
 ---
 title: shut publishes its backfill queue as labels
 description: The shut labeller ships 0.10.0, publishes its backfill queue as labels through a manual workflow, and says more clearly what a Jetstream error was.
-date: 2026-11-30
-tags: [shut, moderation, labeller]
+date: '2026-11-30'
+tags:
+  - shut
+  - moderation
+  - labeller
 draft: false
+atUri: at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3n3nd3rqxd62m
 ---
 
 shut is a labeller, and this release publishes its backfill queue as labels.

@@ -1,9 +1,14 @@
 ---
 title: backup-on-leave becomes a configurable Kotlin Fabric mod
 description: The leave-backup mod is rewritten in Kotlin, gated on disk, load and tick time, and the Minecraft server moves from PaperMC to Fabric to run it.
-date: 2026-11-29
-tags: [minecraft, fabric, backups, mc-server]
+date: '2026-11-29'
+tags:
+  - minecraft
+  - fabric
+  - backups
+  - mc-server
 draft: false
+atUri: at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3n3nd3s2aef24
 ---
 
 A backup that runs whenever a player leaves only helps if it does not make the server stutter, so the mod now checks before it runs.

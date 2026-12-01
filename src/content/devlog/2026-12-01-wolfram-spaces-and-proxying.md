@@ -1,9 +1,15 @@
 ---
 title: Wolfram grows Spaces, proxying and a fuzzing pass
 description: Wolfram takes releases 0.47 to 0.51 with Spaces primitives, labels on posts and profiles, per-request proxying and libFuzzer harnesses for its untrusted-input decoders.
-date: 2026-12-01
-tags: [wolfram, c, atproto, spaces, fuzzing]
+date: '2026-12-01'
+tags:
+  - wolfram
+  - c
+  - atproto
+  - spaces
+  - fuzzing
 draft: false
+atUri: at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3n3nd3rja6j2b
 ---
 
 Wolfram, the C library behind Cobalt, Indigo and MetalBear, went from 0.47 to 0.51 in five days.
