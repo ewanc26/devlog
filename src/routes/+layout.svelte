@@ -1,4 +1,5 @@
 <script lang="ts">
+	import SupportNotice from '$lib/components/SupportNotice.svelte';
 	// ── Root layout: header, main content slot, footer ─────────────────────
 
 	import './layout.css';
@@ -25,6 +26,8 @@
 	<Header />
 	<main class="mx-auto w-full max-w-[680px] flex-1 px-6 py-10">
 		{@render children()}
+
+		<SupportNotice />
 	</main>
 	<Footer />
 </div>
