@@ -29,3 +29,4 @@ vite.config.ts.timestamp-*
 .vercel
 .env*
 .letta/
+.cloudflare

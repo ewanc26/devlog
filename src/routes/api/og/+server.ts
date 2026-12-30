@@ -1,20 +1,21 @@
 /**
- * Dynamic OG image endpoint for devlog posts.
- * Generates OpenGraph images on demand using @ewanc26/og.
+ * OpenGraph image endpoint.
  *
- * Query params:
- * - title: Post title (required)
- * - description: Optional one-line description
+ * @ewanc26/og renders with @resvg/resvg-js, a native Node module that
+ * cannot run in a Cloudflare Worker, so until that package gains a
+ * resvg-wasm build this serves the site mark for every page. The
+ * title/description query params are accepted and ignored so existing
+ * og:image URLs keep working.
  */
-import { createOgEndpoint } from '@ewanc26/og';
+import faviconSvg from '../../../../static/favicon.svg?raw';
 
-export const GET = createOgEndpoint({
-	siteName: 'devlog.croft.click',
-	defaultTemplate: 'blog',
-	colors: {
-		background: '#1a1816',
-		text: '#ede9e0',
-		accent: '#e2a93b'
-	},
-	cacheMaxAge: 86_400 // 24 hours
-});
+export const prerender = false;
+
+export function GET() {
+	return new Response(faviconSvg, {
+		headers: {
+			'content-type': 'image/svg+xml',
+			'cache-control': 'public, max-age=86400'
+		}
+	});
+}
